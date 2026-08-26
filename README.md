@@ -148,7 +148,7 @@ SELECT * FROM fact_sales;
 
 # Modeling Layout (Star Schema)
 
-![Star Schema Topology](northwind_start_schema.png)
+![Star Schema Topology](images/northwind_start_schema.png)
 
 * **Central Fact Hub:** `fact_sales` (Aggregated transactional units, monetary casts, and foreign keys).
 * **Dimension Lookup Arms:** 
@@ -164,7 +164,7 @@ SELECT * FROM fact_sales;
 
 To provide clear, non-aggregated financial visibility for corporate reporting, the business logic metrics were custom-authored within a dedicated computation context (`_Calculations`):
 
-![Executive Analytics Dashboard](dashboard.png)
+![Executive Analytics Dashboard](images/dashboard.png)
 
 ### 1. Total Net Sales (Absolute Cash Inflow)
 ```dax
